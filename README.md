@@ -20,6 +20,7 @@
 - **Libra-KDR (Yecomsoft):** UI design for a library and knowledge-discovery platform
 - **IranPeyma:** multilingual public website (Next.js + headless WordPress) and brand design
 - **Oriele.ai:** AI design lab and marketing site
+- **Bargstyle:** web developer for the brand's Shopify store, from launch to ongoing technical work
 - **eSafar:** product design for a travel-booking platform
 
 ## Currently exploring

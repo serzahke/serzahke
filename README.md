@@ -16,7 +16,8 @@
 ## Selected work
 - **Crunch:** multi-tenant hospitality and POS SaaS (technical lead)
 - **LMIS:** information system with data-heavy dashboards
-- **Libra-KDR:** product design and UI for a library and knowledge-discovery platform
+- **Shiva (Yecomsoft):** UI and design system for a multilingual text-to-speech engine, with multilingual components and theme modes
+- **Libra-KDR (Yecomsoft):** UI design for a library and knowledge-discovery platform
 - **IranPeyma:** multilingual public website (Next.js + headless WordPress) and brand design
 - **Oriele.ai:** AI design lab and marketing site
 - **eSafar:** product design for a travel-booking platform
@@ -25,7 +26,7 @@
 AI-powered products and coding agents, robotics, and embedded systems.
 
 ## Background
-MA in Visual Communication (Islamic Azad University, Science and Research Branch, Tehran), and training in Nastaliq calligraphy.
+MA in Visual Communication (Islamic Azad University, Science and Research Branch, Tehran), BA in Visual Communication and Associate in Graphic Design (Enghelab-e Eslami Technical College), and training in Nastaliq calligraphy.
 
 ## Connect
 [Portfolio](https://armankalhori.vercel.app) · [LinkedIn](https://www.linkedin.com/in/arman-kalhori-29515b6b/) · [Behance](https://www.behance.net/armankalho4cd4) · [Email](mailto:arman.kalhori@gmail.com)

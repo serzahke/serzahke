@@ -1,22 +1,31 @@
-# Hi, I'm Arman Kalhori
+# Hi, I'm Arman Kalhori 👋
 
-I'm a Design Technologist based in Tehran. I design and build interfaces and systems for data-heavy enterprise products, combining product design, design systems, and frontend engineering.
+**Design Technologist** based in Tehran: a product designer and software engineer who also leads technical work. I came to software from visual communication and graphic design, so I work across the whole product: from brand and interface design to frontend, backend architecture, and deployment.
 
 ## What I do
-- **Product design:** UI/UX, design systems, prototyping, user research, and RTL and multilingual interfaces
-- **Frontend engineering:** React, TypeScript, Next.js, JavaScript, HTML, and CSS
-- **Motion and visual arts:** Motion graphics, 3D on the web, illustration, and poster design
+- **Product engineering:** full-stack web apps and multi-tenant SaaS, built with a server-first Next.js frontend and a modular Node.js backend
+- **Architecture and leadership:** system design, tenant-aware auth and RBAC, background jobs and queues, and leading small product teams
+- **Product and UI design:** UX, design systems, RTL and multilingual interfaces, branding, and motion
 
-## Background
-I studied Visual Communication (MA) and Graphic Design. Before working on digital products, I trained in Nastaliq calligraphy with the Society of Iranian Calligraphists.
+## Tech stack
+- **Frontend:** TypeScript, React, Next.js (App Router), Tailwind CSS, shadcn/ui, GSAP, Three.js / React Three Fiber
+- **Backend:** Node.js, Express, REST APIs, MongoDB / Mongoose, Redis, RabbitMQ
+- **DevOps:** Docker, Nginx, Linux servers, Cloudflare, Vercel, Google Cloud, GitHub Actions
+- **Design:** Figma, Adobe Creative Suite, Blender
 
 ## Selected work
-- **Libra-KDR:** UI and product design for a library and knowledge-discovery platform
-- **IranPeyma:** Multilingual public website and related product interfaces
-- **eSafar:** Product design and UI for the eSafar travel-booking platform
+- **Crunch:** multi-tenant hospitality and POS SaaS (technical lead)
+- **LMIS:** information system with data-heavy dashboards
+- **Libra-KDR:** product design and UI for a library and knowledge-discovery platform
+- **IranPeyma:** multilingual public website (Next.js + headless WordPress) and brand design
+- **Oriele.ai:** AI design lab and marketing site
+- **eSafar:** product design for a travel-booking platform
+
+## Currently exploring
+AI-powered products and coding agents, robotics, and embedded systems.
+
+## Background
+MA in Visual Communication (Islamic Azad University, Science and Research Branch, Tehran), and training in Nastaliq calligraphy.
 
 ## Connect
-- [Portfolio](https://armankalhori.vercel.app)
-- [LinkedIn](https://www.linkedin.com/in/arman-kalhori-29515b6b/)
-- [Behance](https://www.behance.net/armankalho4cd4)
-- [Email](mailto:arman.kalhori@gmail.com)
+[Portfolio](https://armankalhori.vercel.app) · [LinkedIn](https://www.linkedin.com/in/arman-kalhori-29515b6b/) · [Behance](https://www.behance.net/armankalho4cd4) · [Email](mailto:arman.kalhori@gmail.com)
